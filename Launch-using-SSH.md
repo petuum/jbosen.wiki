@@ -1,7 +1,7 @@
 ### Python running script ###
 For your conveniences, we have provided for you a generic running script `bosen_run.py` under `scripts/`.  
 Usage: `python scripts/jbosen_run.py <path to host file> <app jar file path> <app main class name>`  
-For addition command line argument options, please see `python scripts/jbosen_run.py -h`.
+For addition command line argument options, please see `python scripts/jbosen_run.py -h` as well as [[this guide | jbosen_run.py command line arguments]].
 
 ### Build and run the apps ###
 Currently, there are two out of the box apps for JBosen, SSP Demo and Matrix Factorization.
