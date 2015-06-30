@@ -16,3 +16,24 @@ As part of the YARN requirement, files accessed by the app need to be on HDFS. T
 * All other files that are accessed by the JBosen app need to be transferred to HDFS manually, as mentioned above.
 * To access the application master and JBosen app log, use `yarn logs -applicationId <application id>` where the application id will be printed as part of the YARN client log.
 * In order to use `--ps_hdfs_prefix <HDFS path>` flag correctly, the `<HDFS path>` needs to have r/w permission for both current login user and YARN user, if they are different. Otherwise, users may see permission related exceptions with YARN. 
+
+### Related YARN and HDFS Command Line Tools and Functionalities ###
+
+In the process of running the PS applications on YARN, there is no doubt some of the YARN and HDFS command line tools and functionalities will come in handy.
+
+One of the most important identifier used by YARN to identify the running applications is the application id. When the YARN client is launched, it will print out the application id as part of the log. The application id will be in the format of `application_xxxxxxxxxxxxx_xxxx`.
+
+* An alternative way to find out the application id:  
+    * `yarn application -list`
+    * This command will print out all running applications on YARN with their application ids.
+
+* To obtain the logs from the Application Master and the containers:  
+    * `yarn logs -applicationId <application id>`  
+
+* To kill an application:
+    *  `yarn application -kill <application id>`  
+    Note: In most error cases, the YARN client and the Application Master will kill themselves. In the rare cases on misconfiguration or unexpected errno, the YARN client will not terminate the application. In situations like these, users will need this command in order to manually kill the running application. The users can then obtain logs and investigate the potential cause.
+
+* To move data files to HDFS
+    * `hadoop fs -copyFromLocal <src> <dst>`
+    * Some apps require users to manually move data files from local file system onto HDFS. This command line tools can help to achieve this task.
