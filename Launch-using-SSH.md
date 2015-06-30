@@ -10,12 +10,12 @@ Currently, there are two out of the box apps for JBosen, SSP Demo and Matrix Fac
 Run the following: 
  
 1. `gradle buildSSPDemo`
-2. prepare a host file as explained in the [requirement](https://github.com/petuum/petuum-java/wiki/Requirements) section.
+2. prepare a host file as explained in the [[requirement | Requirements]] section.
 3. `python scripts/jbosen_run.py <path to host file> app/ssp_demo/build/libs/SSPDemo.jar org.petuum.app.ssp_demo.SSPDemo`
 
 #### Matrix Factorization ####
 
-[This](https://github.com/petuum/jbosen-internal/wiki/Matrix-Factorization) contains a step by step instruction on how to run the Matrix Factorization app using SSH.
+[[This | Matrix Factorization]] contains a step by step instruction on how to run the Matrix Factorization app using SSH.
 
 
  
