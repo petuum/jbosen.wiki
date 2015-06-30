@@ -7,4 +7,3 @@
 
 ### Built-in Applications
 * [[Matrix Factorization|Matrix Factorization]]
-* [[Multi-class Logistic Regression|Multi-class Logistic Regression]]
