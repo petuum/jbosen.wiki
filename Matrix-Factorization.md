@@ -11,7 +11,8 @@ The Matrix Factorization App decomposes an N by M matrix D into two lower-rank m
     We have prepared a data file generator: `app/matrixfact/scripts/generate_data.py`.    
     Please follow [[this guide|Test Data Generator]] to prepare a data file.
 5. Run:  
-    `python scripts/jbosen_run.py <path to host file> app/matrixfact/build/libs/MatrixFact.jar org.petuum.app.matrixfact.MatrixFact --app_args "-dataFile <path to data file>"`
+    `python scripts/jbosen_run.py <path to host file> app/matrixfact/build/libs/MatrixFact.jar org.petuum.app.matrixfact.MatrixFact --app_args "-dataFile <path to data file>"`  
+    If you haven't prepared a host file, you may use `machinefile/sample_machinefile` to simulate two hosts on your local machine.
 
 
 Besides the required command line argument `-dataFile` for the app, the Matrix Factorization app also offers other optional command line arguments for further configuration.
