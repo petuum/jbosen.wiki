@@ -3,6 +3,7 @@ JBosen is a version of the Petuum Bosen project written in Java. However, JBosen
 To get started, please download JBosen using
 ```
 git clone https://github.com/petuum/jbosen.git
+cd jbosen
 ```
 Then, follow the sidebar items to setup JBosen, beginning with [[Requirements|Requirements]].
 
