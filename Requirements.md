@@ -3,7 +3,7 @@
 2. The JAVA_HOME environment variable needs to be set properly to the path of the local Java installation.
 
 ### Gradle ###
-1. Gradle 2.2 or above. The Petuum Java project uses Gradle as the building system. You may download Gradle from [here](http://gradle.org).
+1. Gradle 2.2 or above, which is required to build JBosen. You may download Gradle from [here](http://gradle.org).
 2. After you have downloaded Gradle, you should add `gradle/bin` to your PATH environment variable.
 
 ### Host file ###
