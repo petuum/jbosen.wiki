@@ -73,4 +73,4 @@ Furthermore, as explained in "Running Matrix Factorization on Local Clusters" se
 
 In addition to these optional arguments, the JBosen system can be configured using extra command line arguments.  When running on local machines, the jbosen_run.py scripts takes care of these JBosen system configurations. However, when using YARN, users needs to pass in these system arguments as part of the --ps_app_args. A detailed explanation on these arguments are [[here|JBosen system command line configuration arguments]].
 
-**Note" when using `-numLocalWorkerThreads` to set the number of worker threads on each of the client as well as the `-numLocalCommChannels` option, be sure to change the option `--container_vcores` to an appropriate number.**
+**Note: when using `-numLocalWorkerThreads` to set the number of worker threads on each of the client as well as the `-numLocalCommChannels` option, be sure to change the option `--container_vcores` to an appropriate number.**
