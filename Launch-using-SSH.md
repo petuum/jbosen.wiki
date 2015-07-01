@@ -10,7 +10,7 @@ Currently, there are two out of the box apps for JBosen, SSP Demo and Matrix Fac
 Run the following: 
  
 1. `gradle buildSSPDemo`
-2. prepare a host file as explained in the [[requirement | Requirements]] section.
+2. Prepare a host file as explained in the [[requirement | Requirements]] section. You may also use the simple host file at `machinefile/sample_machinefile`, which simulates running two hosts on the same machine.
 3. `python scripts/jbosen_run.py <path to host file> app/ssp_demo/build/libs/SSPDemo.jar org.petuum.app.ssp_demo.SSPDemo`
 
 #### Matrix Factorization ####
