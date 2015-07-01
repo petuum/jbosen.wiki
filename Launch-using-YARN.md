@@ -1,5 +1,11 @@
 ### Building the YARN Client and Application Master ###
-Run `gradle buildYarn` under the project root directory. This will create the YARN client and application master jar files under `jbosen_yarn/build/libs/` directory named `yarnClient.jar` and `yarnApplicationMaster.jar`.
+Run
+
+```
+gradle buildYarn
+```
+
+under the project root directory. This will create the YARN client and application master jar files under `jbosen_yarn/build/libs/` directory named `yarnClient.jar` and `yarnApplicationMaster.jar`.
 ### Running on YARN ###
 For a step by step instruction on a quick start to run SSP Demo, please follow [[here|Quick Start YARN]].   
 For a step by step instruction on how to run Matrix Factorization app on YARN, please follow [[here|Matrix Factorization]].
