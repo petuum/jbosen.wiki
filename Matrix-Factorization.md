@@ -32,7 +32,7 @@ Besides the required command line argument `-dataFile` for the app, the Matrix F
     Learning rate is multiplied by this factor each iteration.  
     Default value: 1
 * `-learningRateEta0`  
-    Learning rate parameter. If you are getting garbage output, try lowering this parameter by 10x or more.  
+    Learning rate parameter. If you are getting garbage output or you see the objective value increase rapidly, try lowering this parameter by 10x or more.  
     Default value: 0.001  
 * `-numMiniBatchesPerEpoch`  
     Equals to number of clock() calls per data sweep.  
