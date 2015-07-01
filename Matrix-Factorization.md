@@ -56,7 +56,7 @@ Make sure the directory on HDFS has the appropriate permission for the user and 
     `gradle buildYarn`   
     This should create two jar files, yarnClient.jar and yarnApplicationMaster.jar under `jbosen_yarn/build/libs`.
 6. Run:  
-    `python scripts/jbosen_yarn_run.py --client_jar_path ps_yarn/build/libs/yarnClient.jar --app_master_jar_path ps_yarn/build/libs/yarnApplicationMaster.jar --ps_app_jar_local_path app/matrixfact/build/libs/MatrixFact.jar --ps_app_args "-dataFile <Path to data file on HDFS> -outputPrefix"`
+    `python scripts/jbosen_yarn_run.py --client_jar_path ps_yarn/build/libs/yarnClient.jar --app_master_jar_path ps_yarn/build/libs/yarnApplicationMaster.jar --ps_app_jar_local_path app/matrixfact/build/libs/MatrixFact.jar --ps_app_args "-dataFile <Path to data file on HDFS> -outputPrefix <Prefix of output files on HDFS>"`
 
     Note: <Path to data file on HDFS> needs to be in the format of `hdfs://<domain>/<path>` in order for the Matrix Factorization app to correctly read local the data file from HDFS.
 
@@ -65,6 +65,6 @@ Make sure the directory on HDFS has the appropriate permission for the user and 
 8. Obtain the results by running:  
     `yarn logs -applicationId <application id>`
 
-Furthermore, as explained in "Running Matrix Factorization on Local Clusters" section, the Matrix Factorization app can take extra optional arguments. Users can simply pass these arguments in `--ps_app_args`. For example, you can output the factor matrices to HDFS using `--ps_app_args "... -outputMatrix <Path to output file on HDFS>"`. Note, all HDFS path provided to the app when running on YARN needs to be in the format of `hdfs://<domain>/<path>`.
+Furthermore, as explained in "Running Matrix Factorization on Local Clusters" section, the Matrix Factorization app can take extra optional arguments. Users can simply pass these arguments in `--ps_app_args`. Note that all HDFS paths provided to the app need to be in the following format of `hdfs://<domain>/<path>`.
 
 In addition to these optional arguments, the JBosen system can be configured using extra command line arguments.  When running on local machines, the jbosen_run.py scripts takes care of these JBosen system configurations. However, when using YARN, users needs to pass in these system arguments as part of the --ps_app_args. A detailed explanation on these arguments are [[here|JBosen system command line configuration arguments]].  Note, when using `-numLocalWorkerThreads` to set the number of worker threads on each of the client as well as the `-numLocalCommChannels` option, be sure to change the option `--container_vcores` to an appropriate number.
