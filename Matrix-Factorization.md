@@ -61,7 +61,9 @@ Make sure the directory on HDFS has the appropriate permission for the user and 
 6. Run:  
     `python scripts/jbosen_yarn_run.py --client_jar_path jbosen_yarn/build/libs/yarnClient.jar --app_master_jar_path jbosen_yarn/build/libs/yarnApplicationMaster.jar --ps_app_jar_local_path app/matrixfact/build/libs/MatrixFact.jar --ps_app_args "-dataFile <Path to data file on HDFS> -outputPrefix <Prefix of output files on HDFS>"`
 
-    Note: <Path to data file on HDFS> needs to be in the format of `hdfs://<domain>/<path>` in order for the Matrix Factorization app to correctly read local the data file from HDFS.
+    **Note: <Path to data file on HDFS> needs to be in the format of `hdfs://<domain>/<path>` in order for the Matrix Factorization app to correctly read local the data file from HDFS.**
+
+    **Note: if -outputPrefix <Prefix> already exists on HDFS, the application may fail to write the output matrices. We recommend deleting <Prefix> from HDFS before running.**
 
 7. Record the application id from the logs.
 
