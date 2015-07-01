@@ -41,7 +41,7 @@ Besides the required command line argument `-dataFile` for the app, the Matrix F
     Output to outputPrefix.L, outputPrefix.W.  
     Default value: Does not output.
 * `-numLocalWorkerThreads`  
-    Number of worker threads to use per host/machine.
+    Number of worker threads to use per host/machine.  
     Default value: 1
 
 To use these, simply add them onto the --app_args argument. For example:  
