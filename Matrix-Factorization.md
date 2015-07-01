@@ -62,7 +62,7 @@ Make sure the directory on HDFS has the appropriate permission for the user and 
     `python scripts/jbosen_yarn_run.py --client_jar_path jbosen_yarn/build/libs/yarnClient.jar --app_master_jar_path jbosen_yarn/build/libs/yarnApplicationMaster.jar --ps_app_jar_local_path app/matrixfact/build/libs/MatrixFact.jar --ps_app_args "-dataFile <Path to data file on HDFS> -outputPrefix <Prefix of output files on HDFS>" --num_nodes X`  
     where `X` is the number of nodes (machines) to use.
 
-    **Note: HDFS paths needs to be in this format: `hdfs://<domain>/<path>`**
+    **Note: HDFS paths must be in this format: `hdfs://<domain>/<path>`**
 
 7. Record the application id from the logs.
 
