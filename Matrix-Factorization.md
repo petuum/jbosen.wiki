@@ -56,7 +56,7 @@ Make sure the directory on HDFS has the appropriate permission for the user and 
     `gradle buildYarn`   
     This should create two jar files, yarnClient.jar and yarnApplicationMaster.jar under `jbosen_yarn/build/libs`.
 6. Run:  
-    `python scripts/jbosen_yarn_run.py --client_jar_path ps_yarn/build/libs/yarnClient.jar --app_master_jar_path ps_yarn/build/libs/yarnApplicationMaster.jar --ps_app_jar_local_path app/matrixfact/build/libs/MatrixFact.jar --ps_app_args "-dataFile <Path to data file on HDFS>"`
+    `python scripts/jbosen_yarn_run.py --client_jar_path ps_yarn/build/libs/yarnClient.jar --app_master_jar_path ps_yarn/build/libs/yarnApplicationMaster.jar --ps_app_jar_local_path app/matrixfact/build/libs/MatrixFact.jar --ps_app_args "-dataFile <Path to data file on HDFS> -outputPrefix"`
 
     Note: <Path to data file on HDFS> needs to be in the format of `hdfs://<domain>/<path>` in order for the Matrix Factorization app to correctly read local the data file from HDFS.
 
