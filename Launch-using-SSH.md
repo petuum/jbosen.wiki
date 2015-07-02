@@ -19,10 +19,3 @@ Run the following:
 1. `gradle buildSSPDemo`
 2. Prepare a host file as explained above. You may also use the simple host file at `machinefile/sample_machinefile`, which simulates running two hosts on your local machine.
 3. `python scripts/jbosen_run.py <path to host file> app/ssp_demo/build/libs/SSPDemo.jar org.petuum.app.ssp_demo.SSPDemo`
-
-#### Matrix Factorization ####
-
-[[This | Matrix Factorization]] contains a step by step instruction on how to run the Matrix Factorization app using SSH.
-
-
- 
