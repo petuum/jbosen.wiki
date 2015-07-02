@@ -1,6 +1,6 @@
 # Contents
 * [[Home|Home]]
-* [[Requirements|Requirements]]
+* [[Building JBosen|Building JBosen]]
 * [[Launch using SSH|Launch using SSH]]
 * [[Launch using YARN|Launch using YARN]]
 * [[Writing an Application|Writing an Application]]
