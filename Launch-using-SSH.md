@@ -1,5 +1,5 @@
 ### Host file ###
-For non-YARN operation, JBosen requires a host file, containing the ip addresses and ports of the machines that JBosen should run on. Each line of the host file should be in the format of `<ip>:<port>`. Below is a sample host file:
+For non-YARN operation, JBosen requires a host file, containing the IP addresses and ports of the machines that JBosen should run on. Each line of the host file should be in the format of `<ip>:<port>`. Below is a sample host file:
 ```
 192.168.1.101:29000
 192.168.1.102:29000
