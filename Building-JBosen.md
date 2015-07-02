@@ -5,7 +5,7 @@ cd jbosen
 ```
 
 ### Java ###
-JBosen requires Java version 7 or above. Please make sure that the JDK is installed and the $JAVA_HOME environment variable is set to the correct path.
+JBosen requires Java version 7 or above. Please make sure that the JDK is installed and the `$JAVA_HOME` environment variable is set to the correct path.
 
 ### Gradle ###
 JBosen uses [Gradle](http://gradle.org) as its dependency manager. Gradle is not required to build JBosen, since you can use the script `gradlew` in the top-level directory of the repository.
