@@ -1,10 +1,17 @@
-### Python running script ###
-For your conveniences, we have provided for you a generic running script `bosen_run.py` under `scripts/`.  
+### Host file ###
+For non-YARN operation, JBosen requires a host file, containing the ip addresses and ports of the machines that JBosen should run on. Each line of the host file should be in the format of `<ip>:<port>`. Below is a sample host file:
+```
+192.168.1.101:29000
+192.168.1.102:29000
+```
+Please make sure that the port users specify for the Petuum does not conflict with other processes running on the cluster. We recommend using ports between 20000 and 30000.
+
+### SSH launch script ###
+For your convenience, we have provided a generic launch script `bosen_run.py` under `scripts/`.  
 Usage: `python scripts/jbosen_run.py <path to host file> <app jar file path> <app main class name>`  
 For additional command line argument options, please see `python scripts/jbosen_run.py -h` as well as [[this guide | jbosen_run.py command line arguments]]. To kill stray JBosen processes after running, please see [[here | Killing all JBosen related process]].
 
-### Build and run the apps ###
-Currently, there are two out of the box apps for JBosen, SSP Demo and Matrix Factorization.
+The launch script provided assumes that password-less ssh is enabled to each of the ip addresses listed.
 
 #### SSP Demo ####
 Run the following: 
