@@ -3,7 +3,7 @@ The Matrix Factorization App decomposes an N by M matrix D into two lower-rank m
 ## Running ##
 
 #### Running Matrix Factorization on Local Clusters ####
-1. Read and follow the [[this|Building JBosen]] section of the Wiki. 
+1. Read and follow [[this|Building JBosen]] section of the Wiki. 
 2. Run:  
     `gradle buildMatrixFact`
 3. Prepare a host file. Each line in the file is of the format: `<ip address>:<port>`.
@@ -50,7 +50,7 @@ To use these, simply add them onto the --app_args argument. For example:
 
 #### Running Matrix Factorization on YARN ####
 
-1. Read and follow the [[requirements|Requirements]] section of the Wiki.
+1. Read and follow [[this|Building JBosen]] section of the Wiki.
 2. Read and follow the section above to make sure the Matrix Factorization app runs correctly on the local machine.
 3. From step 2, users should have gradle build the Matrix Factorization app jar file under `app/matrixfact/build/libs/MatrixFact.jar` and prepared a data file for the app.
 4. Move the the data file onto HDFS by running:  
