@@ -3,7 +3,7 @@ The Matrix Factorization App decomposes an N by M matrix D into two lower-rank m
 ## Running ##
 
 #### Running Matrix Factorization on Local Clusters ####
-1. Read and follow the [[requirements|Requirements]] section of the Wiki. 
+1. Read and follow the [[this|Building JBosen]] section of the Wiki. 
 2. Run:  
     `gradle buildMatrixFact`
 3. Prepare a host file. Each line in the file is of the format: `<ip address>:<port>`.
