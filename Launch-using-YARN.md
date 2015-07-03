@@ -6,6 +6,14 @@ gradle buildYarn
 ```
 
 under the project root directory. This will create the YARN client and application master jar files under `jbosen_yarn/build/libs/` directory named `yarnClient.jar` and `yarnApplicationMaster.jar`.
+
+Or download the jar files directly from our repo:  
+[YARN Client 2.5.2](https://petuum.github.io/jbosen/resources/yarnClient-2.5.2.jar)  
+[YARN Client 2.6.0](https://petuum.github.io/jbosen/resources/yarnClient-2.6.0.jar)
+[YARN Client 2.7.0](https://petuum.github.io/jbosen/resources/yarnClient-2.7.0.jar)
+[YARN ApplicationMaster 2.5.2](https://petuum.github.io/jbosen/resources/yarnApplicationMaster-2.5.2.jar)  
+[YARN ApplicationMaster 2.6.0](https://petuum.github.io/jbosen/resources/yarnApplicationMaster-2.6.0.jar)
+[YARN ApplicationMaster 2.7.0](https://petuum.github.io/jbosen/resources/yarnApplicationMaster-2.7.0.jar)
 ### Running on YARN ###
 For a step by step instruction on a quick start to run SSP Demo, please follow [[here|Quick Start YARN]].   
 For a step by step instruction on how to run Matrix Factorization app on YARN, please follow [[here|Matrix Factorization]].
