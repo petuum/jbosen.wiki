@@ -19,6 +19,7 @@ Or download the jar files directly from our repo:
 * [YARN ApplicationMaster 2.6.0](https://petuum.github.io/jbosen/resources/yarnApplicationMaster-2.6.0.jar)
 
 * [YARN ApplicationMaster 2.7.0](https://petuum.github.io/jbosen/resources/yarnApplicationMaster-2.7.0.jar)
+
 ### Running on YARN ###
 For a step by step instruction on a quick start to run SSP Demo, please follow [[here|Quick Start YARN]].   
 For a step by step instruction on how to run Matrix Factorization app on YARN, please follow [[here|Matrix Factorization]].
