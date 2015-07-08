@@ -1,4 +1,4 @@
-The main interface to JBosen is the `PsTableGroup` class, found in the package `org.petuum.jbosen`. In general, a JBosen application will do the following:
+The main interface to JBösen is the `PsTableGroup` class, found in the package `org.petuum.jbosen`. In general, a JBösen application will do the following:
 
 1. Initialize the global `PsTableGroup` instance.
 2. Use `PsTableGroup` to create tables that are needed.
@@ -39,7 +39,7 @@ For convenience, it is also possible to automatically fill out a `PsConfig` obje
         ...
     }
 
-The arguments that are passed to the main method are `-clientId`, `-hostFile`, `-numLocalWorkerThreads`, and `-numLocalCommChannels`. `PsConfig` is unable to parse an argument list with unknown arguments. However, it is useful for applications to also pass in its own arguments that are unknown to JBosen. There are two solutions to this problem. The first is to simply remove all app-specific arguments from the argument list before parsing it. The second, preferred option is to extend the PsConfig class, using args4j annotations to specify app-specific arguments, and then parse the derived class. For example:
+The arguments that are passed to the main method are `-clientId`, `-hostFile`, `-numLocalWorkerThreads`, and `-numLocalCommChannels`. `PsConfig` is unable to parse an argument list with unknown arguments. However, it is useful for applications to also pass in its own arguments that are unknown to JBösen. There are two solutions to this problem. The first is to simply remove all app-specific arguments from the argument list before parsing it. The second, preferred option is to extend the PsConfig class, using args4j annotations to specify app-specific arguments, and then parse the derived class. For example:
 
     public class AppConfig extends PsConfig {
         @Option(name = "-numIterations", required = true,
@@ -58,7 +58,7 @@ The arguments that are passed to the main method are `-clientId`, `-hostFile`, `
         ...
     }
 
-To do this, the application will need to import `org.kohsuke.args4j.Option`, which is included with the JBosen jar file.
+To do this, the application will need to import `org.kohsuke.args4j.Option`, which is included with the JBösen jar file.
 
 ## Creating tables
 
@@ -67,13 +67,13 @@ After `PsTableGroup` has been initialized, it is possible to create the distribu
 * `int tableId`: The identifier for this table, which must be unique. This identifier is used later to access this table.
 * `int staleness`: The SSP staleness parameter, which bounds the asynchronous operation of the table. Briefly, a worker thread that has called `PsTableGroup.clock()` `n` times will see all updates by workers that have called `PsTableGroup.clock()` up to `n - staleness` times.
 * `RowFactory rowFactory`: A factory object that produces rows stored by this table. The implementation of the row is up to the application.
-* `RowUpdateFactory rowUpdateFactory`: A factory object that produces row updates stored by this table. Essentially, JBosen tables store `Row` objects, which are updated by applying `RowUpdate` objects to them. The implementation of the row update is up to the application.
+* `RowUpdateFactory rowUpdateFactory`: A factory object that produces row updates stored by this table. Essentially, JBösen tables store `Row` objects, which are updated by applying `RowUpdate` objects to them. The implementation of the row update is up to the application.
 
-Since implementing these rows and row updates can be a lot of work, JBosen provides some common pre-implemented tables. For example, `createDenseDoubleTable` creates a table that contains rows and row updates that are essentially fixed-length arrays of `double` values, and applying an update means element-wise addition. For the full list of pre-implemented tables, see the interface or JavaDoc for `PsTableGroup`.
+Since implementing these rows and row updates can be a lot of work, JBösen provides some common pre-implemented tables. For example, `createDenseDoubleTable` creates a table that contains rows and row updates that are essentially fixed-length arrays of `double` values, and applying an update means element-wise addition. For the full list of pre-implemented tables, see the interface or JavaDoc for `PsTableGroup`.
 
 ## Spawning worker threads
 
-After all the necessary tables are created, the application can spawn its worker threads. JBosen expects the number of worker threads to be exactly the number set in `PsConfig.numLocalWorkerThreads`. To inform JBosen that a thread is a worker thread, it must call `PsTableGroup.registerWorkerThread()` before accessing any tables. After doing so, the worker can use `PsTableGroup.getTable(int tableId)` to retrieve the previously created tables, and begin to use them. When the worker has completed running, it must call `PsTableGroup.deregisterWorkerThread()` to inform JBosen. Each worker thread may look something like the following:
+After all the necessary tables are created, the application can spawn its worker threads. JBösen expects the number of worker threads to be exactly the number set in `PsConfig.numLocalWorkerThreads`. To inform JBösen that a thread is a worker thread, it must call `PsTableGroup.registerWorkerThread()` before accessing any tables. After doing so, the worker can use `PsTableGroup.getTable(int tableId)` to retrieve the previously created tables, and begin to use them. When the worker has completed running, it must call `PsTableGroup.deregisterWorkerThread()` to inform JBösen. Each worker thread may look something like the following:
 
     class WorkerThread extends Thread {
         @Override
@@ -85,6 +85,6 @@ After all the necessary tables are created, the application can spawn its worker
         }
     }
 
-## Shut down JBosen
+## Shut down JBösen
 
-When all worker threads have been de-registered, the last thing to do is to shut down JBosen. This is done simply by calling `PsTableGroup.shutdown()`.
+When all worker threads have been de-registered, the last thing to do is to shut down JBösen. This is done simply by calling `PsTableGroup.shutdown()`.
