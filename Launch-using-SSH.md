@@ -7,8 +7,10 @@ For non-YARN operation, JBösen requires a host file, containing the IP addresse
 Please make sure that the port users specify for the Petuum does not conflict with other processes running on the cluster. We recommend using ports between 20000 and 30000.
 
 ### SSH launch script ###
-For your convenience, we have provided a generic launch script `bosen_run.py` under `scripts/`.  
-Usage: `python scripts/jbosen_run.py <path to host file> <app jar file path> <app main class name>`  
+For your convenience, we have provided a generic launch script `bosen_run.py` under `scripts/`. Usage:
+```
+python scripts/jbosen_run.py <path to host file> <app jar file path> <app main class name>
+```
 For additional command line argument options, please see `python scripts/jbosen_run.py -h` as well as [[this guide | jbosen_run.py command line arguments]]. To kill stray JBösen processes after running, please see [[here | Killing all JBösen related process]].
 
 The launch script provided assumes that password-less ssh is enabled to each of the ip addresses listed.
