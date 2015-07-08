@@ -1,22 +1,22 @@
-To get started, please download the JBosen source code using
+To get started, please download the JBösen source code using
 ```
 git clone https://github.com/petuum/jbosen.git
 cd jbosen
 ```
 
 ### Java ###
-JBosen requires Java version 7 or above. Please make sure that the JDK is installed and the `$JAVA_HOME` environment variable is set to the correct path.
+JBösen requires Java version 7 or above. Please make sure that the JDK is installed and the `$JAVA_HOME` environment variable is set to the correct path.
 
 ### Gradle ###
-JBosen uses [Gradle](http://gradle.org) as its dependency manager. Gradle is not required to build JBosen, since you can use the script `gradlew` in the top-level directory of the repository.
+JBösen uses [Gradle](http://gradle.org) as its dependency manager. Gradle is not required to build JBösen, since you can use the script `gradlew` in the top-level directory of the repository.
 
-### Building JBosen ###
+### Building JBösen ###
 
 To build all of the source files included, simply run
 ```
 ./gradlew build
 ```
-This will build jbosen, the built-in applications in `app/`, as well as jbosen_yarn.
+This will build JBösen, the built-in applications in `app/`, as well as modules for YARN support.
 
 ### Hadoop/YARN (Only for running on YARN cluster) ###
 1. Install and configure HDFS and YARN on the cluster properly.
