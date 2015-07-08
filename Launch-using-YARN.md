@@ -1,5 +1,5 @@
 ### Building the YARN Client and Application Master ###
-Run
+First, run
 
 ```
 gradle buildYarn
@@ -32,9 +32,9 @@ These are the required command line arguments for running the ps app on YARN. Fo
 As part of the YARN requirement, files accessed by the app need to be on HDFS. Therefore, users need to put data files onto HDFS manually and pass the complete HDFS paths (with the format hdfs://\<domain\>/\<path\>) of the files as command line arguments.
 
 ### Things to watch out for ###
-* YARN client, application master and JBosen app jar files need to be on local filesystem. The YARN client takes care of transferring the jar files into HDFS and containers.
-* All other files that are accessed by the JBosen app need to be transferred to HDFS manually, as mentioned above.
-* To access the application master and JBosen app log, use `yarn logs -applicationId <application id>` where the application id will be printed as part of the YARN client log.
+* YARN client, application master and JBösen app jar files need to be on local filesystem. The YARN client takes care of transferring the jar files into HDFS and containers.
+* All other files that are accessed by the JBösen app need to be transferred to HDFS manually, as mentioned above.
+* To access the application master and JBösen app log, use `yarn logs -applicationId <application id>` where the application id will be printed as part of the YARN client log.
 * In order to use `--ps_hdfs_prefix <HDFS path>` flag correctly, the `<HDFS path>` needs to have r/w permission for both current login user and YARN user, if they are different. Otherwise, users may see permission related exceptions with YARN. 
 
 ### Related YARN and HDFS Command Line Tools and Functionalities ###
